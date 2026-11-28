@@ -10,6 +10,22 @@
             </parameter>
             <result type="integer" description="The count."/>
         </command>
+        <command name="save layout" code="WSpcsvly" description="Save which window is on which Space, with its size and position, under a name. Replaces a layout with the same name.">
+            <cocoa class="WhichSpace.SaveLayoutCommand"/>
+            <direct-parameter type="text" description="The layout name."/>
+            <result type="integer" description="The number of windows saved."/>
+        </command>
+        <command name="restore layout" code="WSpcrsly" description="Open the apps in a saved layout and put their windows back on their Spaces at their saved size and position.">
+            <cocoa class="WhichSpace.RestoreLayoutCommand"/>
+            <direct-parameter type="text" description="The layout name."/>
+            <result type="text" description="A summary of what was restored."/>
+        </command>
+        <command name="list layouts" code="WSpclsly" description="The names of the saved layouts.">
+            <cocoa class="WhichSpace.ListLayoutsCommand"/>
+            <result description="The layout names.">
+                <type type="text" list="yes"/>
+            </result>
+        </command>
         <command name="copy diagnostics" code="WSpccpdg" description="Copy a summary of the current setup to the clipboard, and return it.">
             <cocoa class="WhichSpace.CopyDiagnosticsCommand"/>
             <result type="text" description="The diagnostics report."/>

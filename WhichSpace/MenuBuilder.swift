@@ -22,6 +22,9 @@ enum MenuBuilder {
         labelItem.view = labelField
         menu.addItem(labelItem)
         menu.addItem(.separator())
+        let layoutsItem = WindowLayoutMenuController.shared.makeMenuItem()
+        showImage(of: layoutsItem)
+        menu.addItem(layoutsItem)
         configureSettingsMenuItem(in: menu, target: target)
         menu.addItem(.separator())
         configureUpdateMenuItem(in: menu, target: target)
